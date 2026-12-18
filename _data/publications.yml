@@ -1,7 +1,32 @@
 main:
-
+  - title: Reasoning About Hierarchical Bounded-Rationality in Multi-Agent Systems
+    authors: Chunyan Mu and Tien-Hoang-Dat Nguyen and Vadim Malvone
+    conference_short: AAAI 2027
+    conference: AAAI 2027
+    pdf: assets/files/aaai27-a.pdf
+    supp: 
+    report: 
+    slides: assets/files/aaai27-a-slides.pdf
+    code: #https://github.com/MrGiovanni/ContinualLearning
+    bibtex: #assets/files/aaai27-a-bib.txt
+    image: #./assets/img/teaser_example_2.png
+    notes: #Early Accept
+    
+  - title: Model Checking Natural Strategies with Stochastic Transitions and Asymmetric Beliefs
+    authors: Vadim Malvone and Chunyan Mu and Tien-Hoang-Dat Nguyen
+    conference_short: AAAI 2027
+    conference: AAAI 2027
+    pdf: assets/files/aaai27-b-paper.pdf
+    supp: assets/files/aaai27-b-supp.pdf
+    report: 
+    slides: 
+    code: #https://github.com/MrGiovanni/ContinualLearning
+    bibtex: #assets/files/aaai27-b-bib.txt
+    image: #./assets/img/teaser_example_2.png
+    notes: #Early Accept
+    
   - title: Counterfactual Reasoning for Responsibility Attribution in Probabilistic Multi-Agent Systems
-    authors: Chunyan Mu and Muhammad Najib #Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
+    authors: Chunyan Mu and Muhammad Najib 
     conference_short: IJCAI-ECAI 2026
     conference: IJCAI-ECAI 2026
     pdf: assets/files/ijcai26.pdf
