@@ -6,7 +6,7 @@ main:
     pdf: assets/files/aaai27-a.pdf
     supp: 
     report: 
-    slides: assets/files/aaai27-a-slides.pdf
+    slides: #assets/files/aaai27-a-slides.pdf
     code: #https://github.com/MrGiovanni/ContinualLearning
     bibtex: #assets/files/aaai27-a-bib.txt
     image: #./assets/img/teaser_example_2.png
@@ -20,7 +20,7 @@ main:
     supp: assets/files/aaai27-b-supp.pdf
     report: 
     slides: 
-    code: #https://github.com/MrGiovanni/ContinualLearning
+    code: 
     bibtex: #assets/files/aaai27-b-bib.txt
     image: #./assets/img/teaser_example_2.png
     notes: #Early Accept
@@ -33,7 +33,7 @@ main:
     #supp: assets/files/ijcai26-supp.pdf
     report: assets/files/ijcai26-report.pdf
     slides: assets/files/ijcai26-slides.pdf
-    code: #https://github.com/MrGiovanni/ContinualLearning
+    code: 
     bibtex: assets/files/ijcai26-bib.txt
     image: #./assets/img/teaser_example_2.png
     notes: #Early Accept
@@ -45,7 +45,7 @@ main:
     pdf: assets/files/aamas26a.pdf
     report: 
     slides: assets/files/aamas26-slides.pdf
-    code: #https://github.com/MrGiovanni/ContinualLearning
+    code: 
     bibtex: assets/files/aamas26a-bib.txt
     image: #./assets/img/teaser_example_2.png
     notes: #Early Accept
@@ -57,7 +57,7 @@ main:
     pdf: assets/files/aaai25a.pdf
     report: https://arxiv.org/pdf/2411.00146
     slides: assets/files/aaai25-slides.pdf
-    code: #https://github.com/MrGiovanni/ContinualLearning
+    code: 
     bibtex:  assets/files/aaai25a-bib.txt
     image: #./assets/img/teaser_example_2.png
     notes: #Early Accept
@@ -68,7 +68,7 @@ main:
     conference: AAAI 2025
     pdf: assets/files/aaai25b.pdf
     report: https://arxiv.org/pdf/2412.15135
-    code: #https://github.com/MrGiovanni/ContinualLearning
+    code: 
     bibtex: assets/files/aaai25b-bib.txt
     image: #./assets/img/teaser_example_2.png
     notes: #Early Accept
@@ -79,7 +79,7 @@ main:
     conference: Journal of Logical and Algebraic Methods in Programming (2024)
     pdf: assets/files/j-logic-algebraic-method24.pdf
     report: 
-    code: #https://github.com/MrGiovanni/ContinualLearning
+    code: 
     supp: assets/files/supp-bunch-logic.pdf
     bibtex: assets/files/bunch24-bib.txt
     image: #./assets/img/teaser_example_2.png
@@ -92,7 +92,7 @@ main:
     pdf: assets/files/ecai23.pdf
     report: 
     slides: assets/files/ecai23-slides.pdf
-    code: #https://github.com/MrGiovanni/ContinualLearning
+    code: #
     bibtex: assets/files/ecai23-bib.txt
     image: #./assets/img/teaser_example_2.png
     notes: #Early Accept
@@ -103,7 +103,7 @@ main:
     conference: IEEE Transactions on Dependable and Secure Computing (TDSC), 2023
     pdf: assets/files/ieee-tdsc23.pdf
     report: 
-    code: #https://github.com/MrGiovanni/ContinualLearning
+    code: 
     bibtex: assets/files/tdsc23-bib.txt
     image: #./assets/img/teaser_example_2.png
     notes: #Early Accept
