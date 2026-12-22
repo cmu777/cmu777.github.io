@@ -1,4 +1,40 @@
 main:
+  - title: A Quantitative Strategic Logic for Reasoning about Bias in Probabilistic Multiagent Systems
+    authors: Chunyan Mu 
+    conference_short: AAMAS 2027
+    conference: AAMAS 2027
+    pdf: assets/files/aamas27-q-bias-paper.pdf
+    report: assets/files/aamas27-q-bias-report.pdf
+    slides: 
+    code: 
+    bibtex: # assets/files/aamas27a-bib.txt
+    image: #./assets/img/teaser_example_2.png
+    notes: #Early Accept
+  
+  - title: Graded Causal Responsibility over Multi-Agent Plans
+    authors: Chunyan Mu and Nir Oren
+    conference_short: AAMAS 2027
+    conference: AAMAS 2027
+    pdf: assets/files/aamas27-g-resp-paper.pdf
+    report: assets/files/aamas27-g-resp-report.pdf
+    slides: 
+    code: 
+    bibtex: # assets/files/aamas27b-bib.txt
+    image: #./assets/img/teaser_example_2.png
+    notes: #Early Accept
+
+  - title: Arguing about Responsibility - Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information
+    authors: Chunyan Mu and Muhammad Najib and Nir Oren
+    conference_short: AAMAS 2027
+    conference: AAMAS 2027
+    pdf: assets/files/aamas27-defeasible-resp-paper.pdf
+    report: assets/files/aamas27-defeasible-resp-report.pdf
+    slides: 
+    code: 
+    bibtex: # assets/files/aamas27c-bib.txt
+    image: #./assets/img/teaser_example_2.png
+    notes: #Early Accept
+  
   - title: Reasoning About Hierarchical Bounded-Rationality in Multi-Agent Systems
     authors: Chunyan Mu and Tien-Hoang-Dat Nguyen and Vadim Malvone
     conference_short: AAAI 2027
