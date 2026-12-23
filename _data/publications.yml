@@ -16,7 +16,7 @@ main:
     conference_short: AAMAS 2027
     conference: AAMAS 2027
     pdf: assets/files/aamas27-g-resp-paper.pdf
-    report: assets/files/aamas27-g-resp-report.pdf
+    report: https://arxiv.org/pdf/2411.00887 #assets/files/aamas27-g-resp-report.pdf
     slides: 
     code: 
     bibtex: # assets/files/aamas27b-bib.txt
@@ -28,7 +28,7 @@ main:
     conference_short: AAMAS 2027
     conference: AAMAS 2027
     pdf: assets/files/aamas27-defeasible-resp-paper.pdf
-    report: assets/files/aamas27-defeasible-resp-report.pdf
+    report: https://arxiv.org/pdf/2612.37674 #assets/files/aamas27-defeasible-resp-report.pdf
     slides: 
     code: 
     bibtex: # assets/files/aamas27c-bib.txt
