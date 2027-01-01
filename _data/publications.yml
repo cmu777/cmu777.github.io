@@ -4,7 +4,7 @@ main:
     conference_short: AAMAS 2027
     conference: AAMAS 2027
     pdf: assets/files/aamas27-q-bias-paper.pdf
-    report: assets/files/aamas27-q-bias-report.pdf
+    report: https://arxiv.org/abs/2612.36864 #assets/files/aamas27-q-bias-report.pdf
     slides: 
     code: 
     bibtex: # assets/files/aamas27a-bib.txt
@@ -16,7 +16,7 @@ main:
     conference_short: AAMAS 2027
     conference: AAMAS 2027
     pdf: assets/files/aamas27-g-resp-paper.pdf
-    report: https://arxiv.org/pdf/2411.00887 #assets/files/aamas27-g-resp-report.pdf
+    report: https://arxiv.org/abs/2411.00887v2 #https://arxiv.org/pdf/2411.00887 #assets/files/aamas27-g-resp-report.pdf
     slides: 
     code: 
     bibtex: # assets/files/aamas27b-bib.txt
@@ -28,7 +28,7 @@ main:
     conference_short: AAMAS 2027
     conference: AAMAS 2027
     pdf: assets/files/aamas27-defeasible-resp-paper.pdf
-    report: https://arxiv.org/pdf/2612.37674 #assets/files/aamas27-defeasible-resp-report.pdf
+    report: https://arxiv.org/abs/2612.37674 #https://arxiv.org/pdf/2612.37674 #assets/files/aamas27-defeasible-resp-report.pdf
     slides: 
     code: 
     bibtex: # assets/files/aamas27c-bib.txt
@@ -91,7 +91,7 @@ main:
     conference_short: AAAI 2025
     conference: AAAI 2025
     pdf: assets/files/aaai25a.pdf
-    report: https://arxiv.org/pdf/2411.00146
+    report: https://arxiv.org/abs/2411.00146
     slides: assets/files/aaai25-slides.pdf
     code: 
     bibtex:  assets/files/aaai25a-bib.txt
@@ -103,7 +103,7 @@ main:
     conference_short: AAAI 2025
     conference: AAAI 2025
     pdf: assets/files/aaai25b.pdf
-    report: https://arxiv.org/pdf/2412.15135
+    report: https://arxiv.org/abs/2412.15135
     code: 
     bibtex: assets/files/aaai25b-bib.txt
     image: #./assets/img/teaser_example_2.png
