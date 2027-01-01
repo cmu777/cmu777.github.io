@@ -67,7 +67,7 @@ main:
     conference: IJCAI-ECAI 2026
     pdf: assets/files/ijcai26.pdf
     #supp: assets/files/ijcai26-supp.pdf
-    report: assets/files/ijcai26-report.pdf
+    report: https://arxiv.org/abs/2605.13077 #assets/files/ijcai26-report.pdf
     slides: assets/files/ijcai26-slides.pdf
     code: 
     bibtex: assets/files/ijcai26-bib.txt
